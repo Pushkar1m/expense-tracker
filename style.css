@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f7fb;
+}
+
+.custom-navbar{
+    background:#0f172a;
+}
+
+.main-section{
+    min-height:90vh;
+}
+
+.form-card,
+.expense-card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-control,
+.form-select{
+    padding:12px;
+}
+
+.btn-primary{
+    padding:12px;
+}
+
+.table{
+    vertical-align:middle;
+}
+
+.delete-btn{
+    border:none;
+    background:#dc3545;
+    color:white;
+    padding:6px 12px;
+    border-radius:5px;
+}
+
+.footer{
+    background:#0f172a;
+    color:white;
+}
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+@media(max-width:768px){
+
+    .main-section{
+        padding:20px;
+    }
+}
